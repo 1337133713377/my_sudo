@@ -13,11 +13,6 @@ static int check_user(char *name)
         return 84;
     if (getuid() != 0 && check_password(name) == 0)
         return 84;
-    if (is_in_sudoers(name) == 0) {
-        write(2, name, my_strlen(name));
-        write(2, " is not in the my_sudoers file.\n", 32);
-        return 84;
-    }
     return 0;
 }
 

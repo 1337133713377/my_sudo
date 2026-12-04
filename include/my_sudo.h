@@ -17,7 +17,6 @@ int arguments(int argc, char **argv);
 char *get_line(char *file, char *name);
 char *get_field(char *line, int nb);
 char *get_name(int uid);
-int is_in_sudoers(char *name);
 int check_password(char *name);
 
 #endif

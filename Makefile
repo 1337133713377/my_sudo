@@ -14,7 +14,6 @@ SRC	=	main.c				\
 		src/get_line.c		\
 		src/password.c		\
 		src/user.c			\
-		src/sudoers.c			\
 
 OBJ	=	$(SRC:.c=.o)
 
